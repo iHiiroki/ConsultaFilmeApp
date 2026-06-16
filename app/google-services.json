@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1048889249801",
+    "project_id": "consulta-filmes-c349a",
+    "storage_bucket": "consulta-filmes-c349a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048889249801:android:e31ebce823a78b493428d8",
+        "android_client_info": {
+          "package_name": "com.example.consultafilme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV8-EgKKbGupwHzRnNIwoTJCTlN21FkNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
